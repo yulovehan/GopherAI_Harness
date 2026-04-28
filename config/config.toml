@@ -1,0 +1,60 @@
+[mainConfig]
+appName = "GopherAI"
+host = "0.0.0.0"
+port = 9090
+
+[emailConfig]
+authcode = "siyjvtcyyqicbfgb"
+email = "763310588@qq.com"
+
+[redisConfig]
+host = "127.0.0.1"
+port = 6379
+password = ""
+db = 0
+
+[mysqlConfig]
+host = "127.0.0.1"
+port = 3306
+user = "root"
+password = "123456"
+databaseName = "GopherAI"
+charset =  "utf8mb4"
+
+[jwtConfig]
+ expire_duration= 8760
+ issuer= "huanheart"
+ subject= "GopherAI"
+ key= "GopherAI-v1"
+
+ [rabbitmqConfig]
+  host= "localhost"
+  port= 5672
+  username= "guest"
+  password= "guest"
+  vhost= "/"
+
+ [ragModelConfig]
+  embeddingModel= "text-embedding-v4"
+  chatModelName="qwen-turbo"
+  docDir = "./docs"
+  baseUrl="https://dashscope.aliyuncs.com/compatible-mode/v1"
+  dimension=1024
+  rerankModel = "doubao-rerank-250615"
+  rerankEnabled = true
+
+  [voiceServiceConfig]
+  voiceServiceApiKey = "baiduApiKey"
+  voiceServiceSecretKey ="baiduSecretKey"
+
+  [openAIConfig]
+  modelType = "qwen3-max"
+  apiKey = "sk-a9052dbc246b4a39a657b4e9149bfd10"
+  baseUrl = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+
+  [qdrantConfig]
+  host = "127.0.0.1"
+  port = 6333
+  collection = "rag_docs"
+  topK = 5
+  bm25Enabled = true
